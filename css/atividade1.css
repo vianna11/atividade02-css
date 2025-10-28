@@ -1,0 +1,16 @@
+@media screen and (max-width:1130px){
+ .navbar{ position: relative;}
+ .menu{ display: none;}
+ .logo{margin: 0;
+text-align: center;}
+.header{ padding-top: 10px;}
+
+.body{ text-align: center;
+margin: 5%;
+}
+.textmissao img{
+    height: 250px;
+}
+
+
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta name="description" content="AlmaVida: esperança que transforma gerações">
+    <meta charset="UTF-8">
+
+   <link rel="stylesheet" href="../css/atividade1.css" >
+    <meta name="author" content="Carlos Vianna">
+   <style>
+*{margin: 0;
+    margin-bottom: 10px;
+   background-color: #fbf1df;
+
+}
+footer{ background-color: #fbf1df;}
+form{
+    margin-left: 6px;
+}
+h1,body{
+    margin-left: 6px;
+}
+button{
+    height: 30px;
+    width: 200px;
+    border-radius: 30px;
+    background-color: aliceblue;
+}
+button:hover{
+       height: 30px;
+    width: 200px;
+    border-radius: 30px;
+    background-color: rgb(109, 139, 84);
+
+}
+
+
+
+   </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href=responsivo.css>
+<meta><title> AlmaVida formulário</title>
+</head>
+<body> <!--FORMULÁRIO-->
+      <header><img height="100px" src="../img/almavida.png" alt="duas mãos segurando um coração"></header> 
+<h1>AlmaVida – Formulário de Cadastro de Voluntário</h1>
+    <h3>Faça parte do nosso time e leve transformação para quem mais precisa.</H3>
+<form>
+ <label for="nome">Nome Completo</label>
+<input id="form1" required placeholder="Nome completo" id="nome" type="text"> <br>
+<br>
+<label for="cpf">CPF</label>
+<input required placeholder="000.000.000-00" id="cpf" type="text"> 
+<br><br>
+<label for="email">E-mail</label>
+<input placeholder="exemplo@gmail.com" id="email" type="email">  
+<br><br>
+<label for="for">Endereço</label>
+<input required placeholder="Rua da Praça, 100, Centro, Rio de janeiro  RJ" id="endere" type="text">
+<br><br>
+<label  for="telefone">Telefone</label>
+<input required placeholder="(00)00000-0000" id="telefone" type="text">
+<br><br>
+<button id="teste" onclick="vereficar()">Enviar Formulário</button> <br><br><br>
+<p id="mensagem"></p>
+</form>
+<footer><br><br><br><br>
+<img width="150px" src="../img/ajuda.jpg" alt="">
+    <hr><h5> copyright © 2025 AlmaVida.</h5>
+</footer>
+
+<script src="../js/sejavoluntario.js" > </script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Chicle&family=Moo+Lah+Lah&family=Playwrite+AU+TAS:wght@100..400&display=swap');
+*{box-sizing: border-box;}
+body{margin: 0;
+background-size: cover;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+ 
+}
+.navbar{
+   background-color: #eee0c3;
+    display: flex;
+    flex:row wrap;
+justify-content:center;
+align-items: center;
+ font-family: "Chicle", serif;
+/* border: 3px solid blue;  */
+margin-right: 9px;
+position: fixed;
+width: 100%;
+
+}
+.logo{
+        /* border: 1px solid black; */
+   flex: 60%;
+   text-align: center;
+   margin-left: 3%;
+  
+}
+
+.logo h1{
+color:black;
+font-size:40px;
+text-shadow: 2px 2px 4px white;
+}
+.menu{
+    /* border:2px solid red; */
+    flex: 80%;
+    text-align: right;
+    padding: 20px;
+   }
+   .menu a{
+    text-decoration: none;
+    color:black;
+    background-color:#6b4418  ;
+    font-size: 20px;
+    padding: 10px 15px; 
+    text-shadow: 2px 2px 4px white;
+    border-radius: 20px;
+    margin-right:10%;
+    
+
+   }
+  .menu a:hover{
+    text-decoration: none;
+    color:rgb(2, 2, 2);
+    background-color:#a06c30 ;
+    font-size: 25px;
+    padding: 10px 15px;  
+    text-shadow: 2px 2px 4px white;
+    border-radius: 20px;
+    margin-right:12%;
+  }
+  header{
+    /* background-color: gray; */
+padding-top: 100px;
+    
+    
+  }
+  .quemsomos{
+    /* border: 2px solid green; */
+    text-align: center;
+    font-size: 30px;
+    margin-left:50px;
+    margin-right: 50px;
+margin-top: -37px;  }
+  .quemsomos h2{
+    font-family: "Chicle", serif;
+        text-shadow: 1px 1px 3px white;
+        padding-top: 50px;
+        margin-top: 30px
+  }
+  .sobrenos{
+    /* border: 2px solid coral; */
+    font-size: 24px;
+    text-align:center;
+    display:flex;
+    flex:wrap row;
+    justify-content: center;
+     font-family: "Chicle", serif;
+        text-shadow: 1px 1px 3px white;
+}
+.textmissao{
+    /* border: 2px solid coral; */
+    font-size: 20px;
+    text-align:center;
+    display:flex;
+    flex:wrap row;
+    justify-content: center;  
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.textmissao p{
+    flex:60%;
+    justify-content:center;
+   /* border: 3px solid cornflowerblue; */
+    padding-bottom: 30px;
+    margin-top: 100px;
+    margin-right: 30px;
+    margin-left: 60px;
+    font-size:23px;
+     background-image:linear-gradient(to right,#a06c30,rgba(155, 119, 85, 0.8));
+     font-size: 30px;
+    }
+.textmissao img{
+    /* border: 2px solid chocolate; */
+    margin-right:40px;
+    flex:40%;
+}
+.textmissao h2{
+     font-family: "Chicle", serif;
+        text-shadow: 1px 1px 3px white;
+        justify-content: center;
+        margin-bottom: 50px;
+
+
+
+}
+#missao{
+    text-shadow: 1px 1px 3px white;
+    margin-left: 25%;
+    font-size: 40px;
+    font-family: "Chicle", serif;
+    margin-bottom: 1px;
+}
+
+.textmissao img:hover{
+    opacity:0.8;
+
+}
+.visao{
+      /* border: 2px solid rgb(26, 214, 173); */
+    font-size: 23px;
+    text-align:center;
+    display:flex;
+    flex:wrap row;
+     padding-left: 1px;
+     justify-content: center;
+     margin-right: 80px;
+     margin-left: 80px;
+     background-image:linear-gradient(to right,#a06c30,rgba(155, 119, 85, 0.8))
+     
+     
+}
+#h3visao{
+ font-family: "Chicle", serif;
+        text-shadow: 1px 1px 3px white;
+        font-size: 40px;
+        text-align:center;
+    
+}
+#valores{
+     font-family: "Chicle", serif;
+        text-shadow: 1px 1px 3px white;
+        font-size: 35px;
+        margin-left: 60px;
+        
+}
+.lista{
+      /* border: 2px solid rgb(150, 22, 107); */
+    font-size: 20px;
+    text-align:left;
+    display:block;
+     padding: 20px;
+     justify-content: left;
+     margin-left: 60px;
+     list-style: none;
+     font-size: 23px;
+     margin-right: 1310px;
+      background-image:linear-gradient(to right,#a06c30,rgba(155, 119, 85, 0.8))
+}
+#nossahistoriah3{
+        font-family: "Chicle", serif;
+        text-shadow: 1px 1px 3px white;
+        font-size: 50px;
+        text-align: center;
+
+}
+.nossahistoria{
+         /* border: 2px solid rgb(160, 28, 138);  */
+    font-size: 25px;
+    text-align:center;
+    display:flex;
+    flex:wrap row;
+     padding: 20px;
+     justify-content: center;
+ margin-right: 70px;
+     margin-left: 60px;
+     margin-top: 50px;
+     padding-bottom: 10px;
+     margin-bottom: -67px;
+}
+footer{
+    background-color: burlywood;
+}
+ .enderecos{
+            background-color: aquamarine;
+        }
+.enderecos h4{
+      font-family: "Chicle", serif;
+        text-shadow: 1px 1px 3px white;
+        font-size: 50px;
+        text-align: center;
+}
+.enderecos nav{
+   /* border: 2px solid rgb(26, 214, 173); */
+    font-size: 30px;
+    text-align:center;
+    display:flex;
+    flex:wrap row;
+     padding: 20px;
+margin: 4px ;
+     margin-right: -50px;
+     list-style: none;
+     display: flex;
+     justify-content: center;
+     padding-bottom: 1px;
+     padding-top: 1px;
+        text-shadow: 1px 1px 3px white;
+       font-family: "Chicle", serif;
+
+
+}
+.enderecos li{
+    list-style:none;
+}
+.enderecos p{
+    /* background-color: azure; */
+    display: flex;
+    flex-wrap: wrap row;
+       text-shadow: 1px 1px 3px white;
+       font-family: "Chicle", serif;
+       font-size: 30px;
+justify-content: center;
+}
+header{
+    background-image: url(../img/almavida.png);
+    background-size: cover;
+}
+h5{
+    font-size: 20px;
+    text-align: right;
+    margin-right: 80px ;
+}
+
